@@ -1,6 +1,7 @@
 [user]
 	name = Yoelvis Oliveros
 	email = yoelvisoliveros@gmail.com
+	signingKey = /home/yoliveros/.ssh/personal.pub
 [credential]
 	helper = 
   username = yoliveros
@@ -19,3 +20,7 @@
 	smudge = git-lfs smudge -- %f
 	process = git-lfs filter-process
 	required = true
+[gpg]
+	format = ssh
+[commit]
+	gpgsign = true
